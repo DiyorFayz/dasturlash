@@ -14,7 +14,7 @@ import { TRANSLATIONS } from "@/data/translations";
 
 const TESTIMONIAL_MEDIA = [
   { image: "/testimonials/jahongir-rahmonov.webp", initials: "JR" },
-  { image: null as string | null, initials: "AS" },
+  { image: "/testimonials/avez-sharipov.webp", initials: "AS" },
 ] as const;
 
 export function TestimonialsSection() {
@@ -72,19 +72,19 @@ export function TestimonialsSection() {
                   </p>
                 </div>
 
-                <div className="mt-7 flex items-center gap-3.5 border-t border-black/[0.06] pt-5 dark:border-white/[0.08]">
+                <div className="mt-7 flex items-center gap-4 border-t border-black/[0.06] pt-5 dark:border-white/[0.08]">
                   {media.image ? (
-                    <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded-full border border-black/[0.08] dark:border-white/[0.12]">
+                    <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-full border-2 border-black/[0.08] shadow-xs sm:h-20 sm:w-20 dark:border-white/[0.14]">
                       <Image
                         src={media.image}
                         alt={item.name}
-                        width={48}
-                        height={48}
-                        className="h-full w-full object-cover"
+                        width={80}
+                        height={80}
+                        className="h-full w-full object-cover object-top"
                       />
                     </div>
                   ) : (
-                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-[#2563EB]/15 bg-[#2563EB]/8 text-sm font-semibold text-[#2563EB]">
+                    <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full border border-[#2563EB]/15 bg-[#2563EB]/8 text-sm font-semibold text-[#2563EB] sm:h-20 sm:w-20">
                       {media.initials}
                     </div>
                   )}

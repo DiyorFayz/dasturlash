@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowRight, Sparkles } from "lucide-react";
@@ -65,7 +66,21 @@ export function Hero() {
           animate="visible"
           className="mx-auto max-w-3xl text-center"
         >
-          <motion.div variants={heroStaggerItem} className="mb-6 flex justify-center">
+          <motion.div
+            variants={heroStaggerItem}
+            className="mb-6 flex flex-col items-center gap-4"
+          >
+            <div className="relative h-64 w-64 overflow-hidden rounded-full border-4 border-white bg-white shadow-lg sm:h-72 sm:w-72 dark:border-white/20 dark:bg-[#0B0B0D] dark:shadow-[0_0_30px_rgba(34,211,238,0.28)]">
+              <Image
+                src="/diyorbek.webp"
+                alt="Diyorbek"
+                width={288}
+                height={288}
+                priority
+                className="h-full w-full object-cover object-[50%_18%]"
+              />
+            </div>
+
             <span className="inline-flex items-center gap-2 rounded-full border border-black/[0.08] bg-white/75 px-4 py-1.5 text-xs font-medium text-[#6E6E73] shadow-2xs backdrop-blur-md dark:border-white/[0.1] dark:bg-white/[0.06] dark:text-[#A1A1AA]">
               <Sparkles className="h-3.5 w-3.5 text-[#2563EB]" />
               <span>{t.badge}</span>

@@ -24,6 +24,11 @@ html {
 
 body {
   background-color: #FAFAFA;
+  background-image: url("/bg-light.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
   color: #111111;
   font-family: var(--font-sans);
   overflow-x: clip;
@@ -33,6 +38,7 @@ body {
 
 html.dark body {
   background-color: #0B0B0D;
+  background-image: url("/bg-dark.webp");
   color: #F5F5F7;
 }
 
