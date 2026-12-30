@@ -42,6 +42,18 @@ html.dark body {
   color: #F5F5F7;
 }
 
+@media (max-width: 768px) {
+  body {
+    background-image: url("/bg-mobile-light.webp");
+    background-attachment: scroll;
+  }
+
+  html.dark body {
+    background-image: url("/bg-mobile-dark.webp");
+    background-attachment: scroll;
+  }
+}
+
 ::selection {
   background-color: rgba(37, 99, 235, 0.14);
   color: #111111;
