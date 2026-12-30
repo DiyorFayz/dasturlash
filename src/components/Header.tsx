@@ -107,7 +107,31 @@ export function Header() {
           </Link>
         </div>
 
-        <div className="flex items-center gap-2 md:hidden">
+        <div className="flex items-center gap-1.5 md:hidden">
+          <div
+            role="group"
+            aria-label="Tilni tanlash"
+            className="flex items-center rounded-full border border-black/[0.08] bg-white/75 p-0.5 backdrop-blur-sm dark:border-white/[0.1] dark:bg-white/[0.06]"
+          >
+            {LANGS.map((item) => {
+              const active = lang === item.code;
+              return (
+                <button
+                  key={item.code}
+                  type="button"
+                  onClick={() => setLang(item.code)}
+                  className={`rounded-full px-2 py-1 text-[11px] font-semibold transition-colors ${
+                    active
+                      ? "bg-[#111111] text-white dark:bg-[#2563EB]"
+                      : "text-[#6E6E73] hover:text-[#111111] dark:text-[#A1A1AA] dark:hover:text-white"
+                  }`}
+                >
+                  {item.label}
+                </button>
+              );
+            })}
+          </div>
+
           <button
             type="button"
             onClick={toggleTheme}
@@ -153,26 +177,6 @@ export function Header() {
                   {item.label}
                 </Link>
               ))}
-
-              <div className="mt-2 flex items-center gap-2 px-3 py-1">
-                {LANGS.map((item) => {
-                  const active = lang === item.code;
-                  return (
-                    <button
-                      key={item.code}
-                      type="button"
-                      onClick={() => setLang(item.code)}
-                      className={`rounded-full px-3 py-1 text-xs font-semibold transition-colors ${
-                        active
-                          ? "bg-[#111111] text-white dark:bg-[#2563EB]"
-                          : "border border-black/[0.08] text-[#6E6E73] dark:border-white/[0.1] dark:text-[#A1A1AA]"
-                      }`}
-                    >
-                      {item.label}
-                    </button>
-                  );
-                })}
-              </div>
 
               <Link
                 href="/buyurtma"
