@@ -81,7 +81,7 @@ export function Hero() {
               />
             </div>
 
-            <p className="text-xl font-semibold tracking-tight text-[#111111] sm:text-2xl dark:text-[#F5F5F7]">
+            <p className="text-2xl font-bold tracking-tight text-[#111111] sm:text-4xl dark:text-[#F5F5F7]">
               Fayzullayev Diyorbek
             </p>
 
