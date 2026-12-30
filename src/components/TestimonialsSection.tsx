@@ -73,21 +73,15 @@ export function TestimonialsSection() {
                 </div>
 
                 <div className="mt-7 flex items-center gap-4 border-t border-black/[0.06] pt-5 dark:border-white/[0.08]">
-                  {media.image ? (
-                    <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-full border-2 border-black/[0.08] shadow-xs sm:h-20 sm:w-20 dark:border-white/[0.14]">
-                      <Image
-                        src={media.image}
-                        alt={item.name}
-                        width={80}
-                        height={80}
-                        className="h-full w-full object-cover object-top"
-                      />
-                    </div>
-                  ) : (
-                    <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full border border-[#2563EB]/15 bg-[#2563EB]/8 text-sm font-semibold text-[#2563EB] sm:h-20 sm:w-20">
-                      {media.initials}
-                    </div>
-                  )}
+                  <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-full border-2 border-black/[0.08] shadow-xs sm:h-20 sm:w-20 dark:border-white/[0.14]">
+                    <Image
+                      src={media.image}
+                      alt={item.name}
+                      width={80}
+                      height={80}
+                      className="h-full w-full object-cover object-top"
+                    />
+                  </div>
 
                   <div>
                     <div className="text-sm font-semibold text-[#111111] dark:text-[#F5F5F7]">
