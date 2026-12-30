@@ -24,11 +24,6 @@ html {
 
 body {
   background-color: #FAFAFA;
-  background-image: url("/bg-light.webp");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
   color: #111111;
   font-family: var(--font-sans);
   overflow-x: clip;
@@ -36,21 +31,34 @@ body {
   transition: background-color 0.25s ease, color 0.25s ease;
 }
 
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -20;
+  pointer-events: none;
+  background-image: url("/bg-light.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
 html.dark body {
   background-color: #0B0B0D;
-  background-image: url("/bg-dark.webp");
   color: #F5F5F7;
 }
 
+html.dark body::before {
+  background-image: url("/bg-dark.webp");
+}
+
 @media (max-width: 768px) {
-  body {
+  body::before {
     background-image: url("/bg-mobile-light.webp");
-    background-attachment: scroll;
   }
 
-  html.dark body {
+  html.dark body::before {
     background-image: url("/bg-mobile-dark.webp");
-    background-attachment: scroll;
   }
 }
 
